@@ -1,6 +1,6 @@
 Welcome to the RPG-1898 wiki!
 
-![image](https://user-images.githubusercontent.com/9852110/89715504-e4351b80-d99d-11ea-9bd1-b264c9b41f4c.png) 
+![image](https://user-images.githubusercontent.com/9852110/89715731-af29c880-d99f-11ea-86c9-ba0160531660.png)
 
 This is supporting the RPG-Web project; a game world set in Victorian England. See the links on the right for more details.
 
