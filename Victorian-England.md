@@ -1,4 +1,4 @@
-/It is 1898.../
+_It is 1898..._
 
 The defeat of Napolean in 1815 marked the ascension of Britain as the dominant nation across the world. Although the US was lost in a proxy war with France in 1783, Britain still rules Ireland, Canada, Australia, New Zealand, India, Egypt, Nigeria, South Africa, parts of the Caribbean and other parts too (including numerous small islands and regions like Gibraltar). The British Empire is without doubt the greatest and wealthiest in history.
 
