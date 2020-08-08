@@ -6,8 +6,8 @@ Victoria became Queen 20 June 1837. She married her cousin Prince Albert of Saxe
 
 Conservative Robert Gascoyne-Cecil (Lord Salisbury) is prime minister. He has expressed concern at Britain's "splendid isolation", and indicated he wants to form alliance with European nations, which would potentially lead to Britain warring with other nations in Europe. His concern might have arisen the appointment last year of Admiral Alfred von Tirpitz as the German Naval Secretary of State, beginning the transformation of the Imperial German Navy from a small, coastal defence force to a fleet meant to challenge British naval power.
 
-See here for a map of London:
-[https://iiif.lib.harvard.edu/manifests/view/ids:8982549]
+See [here](https://iiif.lib.harvard.edu/manifests/view/ids:8982549) for a map of London:
+
 
 
 # Wars and Conflicts
