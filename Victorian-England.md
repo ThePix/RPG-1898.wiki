@@ -34,13 +34,13 @@ The Metropolitan Police was set up by Peel in 1822, and was deliberately differe
 
 Officers in London are generally armed with a truncheon and rattle (to call for assistance); those in rural areas often have guns. They are far more likely to help someone from the upper classes than the lower.
 
-The ideas presented in "A Scandal in Bohemia", a popular short story published in the Strand magazine just last year, in which a crime can be solved by careful examination of the evidence are generally regarded as fanciful.
+The ideas presented in "A Scandal in Bohemia", a popular short story published in the Strand magazine just a few years ago, in which a crime can be solved by careful examination of the evidence, are generally regarded as fanciful.
 
 Carrying a weapon is pretty common - the streets are just not safe. Knives, especially folding knives, are common (for women too occasionally). A small club, called a "life preserver" is popular too. The sword-cane is declining in popularity.
 
-For guns, revolvers are the most popular type (shotguns in the country). The Lee-Enfield is the best known rifle.
+For guns, revolvers are the most popular type (shotguns in the country). The Lee-Enfield is the best known rifle. Carrying a rifle or shotgun in the city is sure to draw attention, not to say alarm.
 
-The Gatling gun has been around for thirty years, and is the only type of machine gun available. It is big; it comes on two wheels and is water cooled.
+The Gatling gun has been around for thirty years, and is the only type of machine gun available. It is big; it comes on two wheels, is water cooled and typically has a six man team to deploy it.
 
 
 # Social 
@@ -57,7 +57,7 @@ London has a few department stores, including Harrods, Liberty's and Gamages, wi
 
 Woman are generally regarded as lesser, but for years there have been calls for women to be given the vote. This has already happened in the Isle of Mann, and is due to happen next year in New Zealand (and two US states, as long as they are white!). It is generally accepted that a woman's place was in the home - though for the lower classes money is too short to allow that.
 
-With regards to fashion, the bustle and crinoline had disappeared by 1890, though skirts are still tight around the waist. Gloves and hat are compulsory for both men and women of standing. For women, hats are large, often with a floppy brim and ornate plumage. The "Rational Dress Society" was founded in London in 1881 to promote more sensible clothing for women, and while not entirely successful, it is not unknown for women in the 1890s to dress  in a manner that allowed them free movement.
+With regards to fashion, the bustle and crinoline had disappeared by 1890, though skirts are still tight around the waist. Gloves and hat are compulsory for both men and women of standing. For women, hats are large, often with a floppy brim and ornate plumage. The "Rational Dress Society" was founded in London in 1881 to promote more sensible clothing for women, and while not entirely successful, it is not unknown for women in the 1890s to dress in a manner that allows them free movement.
 
 
 # Technology
