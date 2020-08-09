@@ -20,20 +20,13 @@ As the Muslim Ottoman empire (Turkey) declined, Russia stood poised to take over
 
 1867 The Fenian Rising, an attempt at Irish independant, lasted about a day, with twelve deaths.
 
-1877–1878 Russo-Turkish War (no British involvement) saw Russia winning back lands lost in the Crimean war, further weakening the Ottoman empire.
+# The Partition of Africa
 
-1879 The Anglo-Zulu War ended the Zulu nation dominance in Africa.
+Since 1881, several European powers - including Britain - have been scrambling to capture as much of Africa as they can, and this has led to numerous wars on that continent. Up to around 1870, Europe controlled many ports, but very little of the inland continent. Advances in technology (railways, steamsips, telegraph) made the interior potentially more accessible, and so more desirable. The availability of quinine to treat malaria was also a factor.
 
-1878 Epirus Revolt (no British involvement)
+1895-1896 Fourth Anglo-Ashanti War saw Major Robert Baden-Powell lead a native levy of several local tribes to win a brief and bloodless war to, in his word, stop to human sacrifice, slave-trading and protect trade. 50% of the troops fell sick, and  Queen Victoria's son-in-law, Prince Henry of Battenberg, fell ill on the journey there and died on the way back.
 
-1880 Second Anglo Marri War was fought in Iran and Afganistan, Britain won.
-
-1880–1881 Boer War [Now known as the First Boer War] ended in a truce as Britain realised it would cost too much to continue.
-
-1885 Serbo-Bulgarian War (no British involvement) led to the unification of Bulgaria.
-
-1885 Third Anglo-Burmese War was prompted part due to France sniffing around, and lasted just 3 weeks (with odd incidents over the next two years)
-
+1897 Benin Expedition was a punitive attack on Benin City, in west Africa after the massacre of Acting Consul-General James Robert Phillips forces the year before (though they were acting without authority). It marked the end of the Kingdom of Benin.
 
 # Crime and Law
 
